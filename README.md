@@ -197,9 +197,9 @@ for the main loop. These finish in a few minutes and need no real data.
 | `results/auxiliary/` | XGBoost tuning check, focal-loss gamma sweep, LightGBM configuration probe | Sections 4.1, 5.8 |
 | `results/R1/` | the overlap, native-overlap and controlled-experiment files produced by the R1 code (see `CHANGELOG.md`) | for comparison only |
 
-The per-unit prediction and probability files (`.npz`; one file per unit, 0.4 GB in total) are
-not stored in the repository because of their size. They are archived on Zenodo (the DOI is given
-in the data availability statement of the paper) as `rerun_results.zip` and `extension_results.zip`, the folders
+The per-unit prediction and probability files (`.npz`; one file per unit, about 0.5 GB in total) are
+not stored in the repository because of their size. They are archived on Zenodo
+(https://doi.org/10.5281/zenodo.25101405) as `rerun_results.zip` and `extension_results.zip`, the folders
 exactly as `rerun_with_predictions.py` and `run_extensions.py` wrote them; unpack them beside the
 scripts and the summary and calibration commands below run on them unchanged. Every summary
 file above was computed from them by the scripts listed in the layout.
