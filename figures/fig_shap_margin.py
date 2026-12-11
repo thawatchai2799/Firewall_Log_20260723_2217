@@ -26,17 +26,17 @@ LABELS = {"Heartbleed": "Heartbleed", "Sql Injection": "SQL Injection", "Backdoo
           "Shellcode": "Shellcode", "Bot": "Bot", "DoS": "DoS", "XSS": "XSS",
           "Brute Force": "Brute Force", "Analysis": "Analysis", "reset-both": "reset-both"}
 # label anchor positions in data coordinates (x, y); a thin leader line joins label and marker
-POS = {("Overlap", "Heartbleed"): (0.14, 19.3), ("Overlap", "Bot"): (0.13, 16.6),
-       ("Overlap", "Shellcode"): (0.15, 11.0), ("Overlap", "Sql Injection"): (0.50, 14.2),
-       ("Overlap", "reset-both"): (0.78, 10.6), ("Overlap", "XSS"): (0.70, 3.6),
-       ("Overlap", "Brute Force"): (0.46, 2.2), ("Overlap", "Analysis"): (0.74, 5.6),
-       ("Overlap", "Backdoors"): (0.60, 0.1), ("Overlap", "DoS"): (0.78, -0.7),
+POS = {("Overlap", "Heartbleed"): (0.14, 19.3), ("Overlap", "Bot"): (0.27, 17.3),
+       ("Overlap", "Shellcode"): (0.08, 13.1), ("Overlap", "Sql Injection"): (0.72, 14.6),
+       ("Overlap", "reset-both"): (0.78, 10.6), ("Overlap", "XSS"): (0.70, 3.9),
+       ("Overlap", "Brute Force"): (0.46, 2.2), ("Overlap", "Analysis"): (0.70, 2.5),
+       ("Overlap", "Backdoors"): (0.70, 0.9), ("Overlap", "DoS"): (0.84, -0.8),
        ("Instances", "Heartbleed"): (25, 19.3), ("Instances", "Bot"): (170, 16.6),
        ("Instances", "Shellcode"): (150, 12.5), ("Instances", "Sql Injection"): (60, 11.1),
        ("Instances", "reset-both"): (130, 8.8), ("Instances", "XSS"): (90, 4.6),
        ("Instances", "Brute Force"): (60, 3.0), ("Instances", "Analysis"): (5000, 4.3),
        ("Instances", "Backdoors"): (150, -0.9), ("Instances", "DoS"): (60000, 2.2)}
-HA = {("Overlap", "DoS"): "left", ("Overlap", "Backdoors"): "right", ("Instances", "DoS"): "left",
+HA = {("Overlap", "DoS"): "left", ("Overlap", "Backdoors"): "right", ("Overlap", "Bot"): "left", ("Overlap", "Shellcode"): "left", ("Overlap", "Sql Injection"): "right", ("Overlap", "Analysis"): "right", ("Overlap", "XSS"): "right", ("Instances", "DoS"): "left",
       ("Instances", "Analysis"): "left"}
 
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7.4,

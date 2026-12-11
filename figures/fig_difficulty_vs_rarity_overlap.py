@@ -4,7 +4,7 @@ Per-class F1 against class size (left) and measured class overlap (right) for th
 (bottom). F1 values come from the seeded re-run (mean over folds); overlap is the
 composite of five data-complexity measures (min-max scaled, then averaged).
 
-Reads table_overlap_measures_v2.csv from the folder this script sits in and writes
+Reads table_overlap_measures.csv from the folder this script sits in and writes
 fig_difficulty_vs_rarity_overlap.png and .pdf (600 DPI) next to it.
 """
 import os
@@ -15,7 +15,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-df = pd.read_csv(os.path.join(HERE, "table_overlap_measures_v2.csv"))
+df = pd.read_csv(os.path.join(HERE, "table_overlap_measures.csv"))
 
 INK, INK2, GRID = "#0b0b0b", "#52514e", "#d8d7d2"
 DS = {"A": ("#2a78d6", "o", "Dataset A (firewall)"),
@@ -32,11 +32,11 @@ POS = {
     (0, 0, "Heartbleed"): (25, 0.90), (0, 0, "Sql Injection"): (45, 0.44), (0, 0, "reset-both"): (75, 0.56),
     (0, 0, "Shellcode"): (400, 0.80), (0, 0, "Backdoors"): (6000, 0.14),
     (0, 1, "Heartbleed"): (0.12, 0.73), (0, 1, "Shellcode"): (0.27, 0.80), (0, 1, "reset-both"): (0.70, 0.76),
-    (0, 1, "Sql Injection"): (0.66, 0.44), (0, 1, "Backdoors"): (0.72, 0.16),
+    (0, 1, "Sql Injection"): (0.67, 0.30), (0, 1, "Backdoors"): (0.66, 0.15),
     (1, 0, "Heartbleed"): (25, 0.93), (1, 0, "Sql Injection"): (12, 0.28), (1, 0, "reset-both"): (130, 0.34),
     (1, 0, "Shellcode"): (400, 0.80), (1, 0, "Backdoors"): (6000, 0.22),
-    (1, 1, "Heartbleed"): (0.12, 0.78), (1, 1, "Shellcode"): (0.23, 0.62), (1, 1, "reset-both"): (0.80, 0.30),
-    (1, 1, "Sql Injection"): (0.66, 0.24), (1, 1, "Backdoors"): (0.62, 0.01),
+    (1, 1, "Heartbleed"): (0.12, 0.78), (1, 1, "Shellcode"): (0.23, 0.62), (1, 1, "reset-both"): (0.80, 0.40),
+    (1, 1, "Sql Injection"): (0.60, 0.10), (1, 1, "Backdoors"): (0.62, 0.21),
 }
 LABELS["Sql Injection"] = "SQL Injection"
 

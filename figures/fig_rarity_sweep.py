@@ -5,7 +5,7 @@ and the F1 of that class is measured for the MLP (no resampling) and XGBoost. Po
 are the mean over three seeds; bars are one standard deviation. The rightmost point of
 each panel is the full class.
 
-Reads table_rarity_sweep_from_log.csv from the folder this script sits in and writes
+Reads rarity_sweep_runs.csv from the folder this script sits in and writes
 fig_rarity_sweep.png and .pdf (600 DPI) next to it.
 """
 import os
@@ -15,7 +15,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-df = pd.read_csv(os.path.join(HERE, "table_rarity_sweep_from_log.csv"))
+df = pd.read_csv(os.path.join(HERE, "rarity_sweep_runs.csv"))
 
 INK, INK2, GRID = "#0b0b0b", "#52514e", "#d8d7d2"
 MODELS = {"xgb": ("#2a78d6", "o", "XGBoost"), "mlp": ("#eb6834", "s", "MLP")}
