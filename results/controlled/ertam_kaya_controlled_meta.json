@@ -1,0 +1,73 @@
+{
+  "dataset": "ertam_kaya",
+  "device": "cuda",
+  "n_classes": 4,
+  "class_names": [
+    "allow",
+    "deny",
+    "drop",
+    "reset-both"
+  ],
+  "train_rows": 49149,
+  "test_rows": 16383,
+  "n_missing_cells_imputed": 0,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "models": [
+    "mlp",
+    "xgb"
+  ],
+  "designs": [
+    "shared_pool",
+    "disjoint_pool",
+    "self_blend"
+  ],
+  "targets": [
+    "drop",
+    "deny",
+    "allow"
+  ],
+  "skip": [
+    "overlap"
+  ],
+  "rarity_levels": [
+    25,
+    50,
+    100,
+    250,
+    500,
+    1000,
+    2500,
+    5000
+  ],
+  "alpha_levels": [
+    0.0,
+    0.3,
+    0.5,
+    0.65,
+    0.8,
+    0.9
+  ],
+  "measurement": {
+    "cap_target": 2000,
+    "cap_other": 8000,
+    "k_for_R": 5,
+    "self_exclusion": "by index; duplicates are legitimate neighbours",
+    "ties": "N3_tie_aware resolves ties at the nearest distance by majority"
+  },
+  "mlp": {
+    "hidden_size": 200,
+    "epochs": 100,
+    "batch_size": 512,
+    "lr": 0.001
+  },
+  "xgb": {
+    "n_estimators": 400,
+    "max_depth": 6,
+    "tree_method": "hist"
+  },
+  "total_seconds": 9144.2
+}

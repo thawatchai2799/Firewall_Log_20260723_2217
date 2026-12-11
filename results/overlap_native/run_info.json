@@ -1,0 +1,19 @@
+{
+  "finished": "2026-12-10T12:22:46",
+  "args": {
+    "datasets": [
+      "ertam_kaya",
+      "cicids2017",
+      "unsw_nb15"
+    ],
+    "output": "overlap_native_results_v3",
+    "class_cap": 2000,
+    "total_cap": 12000,
+    "n_draws": 5,
+    "k": 5,
+    "heartbeat": 30.0,
+    "selftest": false
+  },
+  "failed": [],
+  "elapsed_seconds": 1137.2769012451172
+}

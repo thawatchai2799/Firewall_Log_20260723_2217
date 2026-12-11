@@ -1,0 +1,7 @@
+dataset,representation,rows,columns,cells_missing,cells_missing_pct,rows_affected,rows_affected_pct,columns_affected,max_fold_median_diff
+ertam_kaya,common,65532,9,0,0.0,0,0.0,,0.0
+ertam_kaya,native,65532,11,0,0.0,0,0.0,,0.0
+cicids2017,common,2830743,8,0,0.0,0,0.0,,0.0
+cicids2017,native,2830743,78,5734,0.0025969443539318304,2867,0.1012808298033414,Flow Bytes/s;Flow Packets/s,10.390511999999944
+unsw_nb15,common,2540047,10,312,0.0012283237278680277,308,0.012125759877671555,dst_port;src_port,11.0
+unsw_nb15,native,2540047,43,2778336,2.543750769819577,1452911,57.20016204424564,is_ftp_login;ct_flw_http_mthd;dsport;sport,11.0

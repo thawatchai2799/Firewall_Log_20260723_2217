@@ -1,0 +1,76 @@
+
+==== xgb_classweight  (n = 29 classes) ====
+base: overlap -0.710 [-1.079, -0.341] p=0.0005; log n +0.048 [-0.028, +0.124] p=0.2026; R2=0.468
+partial correlations: overlap -0.61, log n +0.25
+Spearman rho(Overlap, F1) = -0.64 (p=0.0002)
+Spearman rho(logn, F1) = +0.55 (p=0.0018)
+min100 (n=25): overlap -0.767 p=0.0002; log n +0.147 p=0.0033
+dataset FE: overlap -0.652 p=0.0039; log n +0.055 p=0.1728
+min100 + FE (n=25): overlap -0.798 p=0.0015; log n +0.145 p=0.0050
+leave out A (n=25): overlap -0.788 p=0.0007; log n +0.062 p=0.1162
+leave out B (n=14): overlap -0.816 p=0.0048; log n -0.005 p=0.9413
+leave out C (n=19): overlap -0.543 p=0.0597; log n +0.058 p=0.2549
+WLS: overlap -0.533 p=0.0000; log n +0.078 p=0.0005
+ranks: overlap -0.566 p=0.0001; log n +0.462 p=0.0008
+N1: -0.631 p=0.0007; log n +0.031 p=0.4392; R2=0.455
+N2: -0.380 p=0.1175; log n +0.093 p=0.0372; R2=0.225
+N3: -0.669 p=0.0002; log n +0.043 p=0.2444; R2=0.499
+R: -0.518 p=0.0024; log n +0.045 p=0.2692; R2=0.406
+F1inv: -0.767 p=0.0154; log n +0.147 p=0.0028; R2=0.323
+
+==== xgb_smote  (n = 29 classes) ====
+base: overlap -0.796 [-1.107, -0.485] p=0.0000; log n +0.059 [-0.005, +0.123] p=0.0701; R2=0.615
+partial correlations: overlap -0.72, log n +0.35
+Spearman rho(Overlap, F1) = -0.64 (p=0.0002)
+Spearman rho(logn, F1) = +0.62 (p=0.0004)
+min100 (n=25): overlap -0.824 p=0.0000; log n +0.157 p=0.0002
+dataset FE: overlap -0.739 p=0.0003; log n +0.067 p=0.0616
+min100 + FE (n=25): overlap -0.843 p=0.0001; log n +0.156 p=0.0004
+leave out A (n=25): overlap -0.842 p=0.0001; log n +0.064 p=0.0724
+leave out B (n=14): overlap -0.785 p=0.0005; log n +0.066 p=0.1437
+leave out C (n=19): overlap -0.701 p=0.0087; log n +0.056 p=0.2089
+WLS: overlap -0.750 p=0.0000; log n +0.122 p=0.0001
+ranks: overlap -0.558 p=0.0000; log n +0.526 p=0.0001
+N1: -0.742 p=0.0000; log n +0.036 p=0.2688; R2=0.637
+N2: -0.509 p=0.0250; log n +0.108 p=0.0091; R2=0.347
+N3: -0.754 p=0.0000; log n +0.053 p=0.0863; R2=0.659
+R: -0.607 p=0.0001; log n +0.053 p=0.1308; R2=0.566
+F1inv: -0.774 p=0.0101; log n +0.164 p=0.0006; R2=0.387
+
+==== mlp_baseline_smote  (n = 29 classes) ====
+base: overlap -0.873 [-1.097, -0.649] p=0.0000; log n +0.107 [+0.061, +0.153] p=0.0001; R2=0.825
+partial correlations: overlap -0.84, log n +0.68
+Spearman rho(Overlap, F1) = -0.68 (p=0.0000)
+Spearman rho(logn, F1) = +0.67 (p=0.0001)
+min100 (n=25): overlap -0.843 p=0.0000; log n +0.177 p=0.0000
+dataset FE: overlap -0.819 p=0.0000; log n +0.114 p=0.0001
+min100 + FE (n=25): overlap -0.788 p=0.0000; log n +0.179 p=0.0000
+leave out A (n=25): overlap -0.883 p=0.0000; log n +0.110 p=0.0002
+leave out B (n=14): overlap -0.852 p=0.0000; log n +0.116 p=0.0042
+leave out C (n=19): overlap -0.847 p=0.0001; log n +0.103 p=0.0042
+WLS: overlap -0.304 p=0.0039; log n +0.050 p=0.0101
+ranks: overlap -0.589 p=0.0000; log n +0.575 p=0.0000
+N1: -0.788 p=0.0000; log n +0.084 p=0.0015; R2=0.820
+N2: -0.567 p=0.0062; log n +0.161 p=0.0001; R2=0.549
+N3: -0.774 p=0.0000; log n +0.104 p=0.0001; R2=0.813
+R: -0.669 p=0.0000; log n +0.100 p=0.0007; R2=0.778
+F1inv: -0.876 p=0.0012; log n +0.224 p=0.0000; R2=0.598
+
+==== mlp_cost_sensitive  (n = 29 classes) ====
+base: overlap -0.262 [-0.593, +0.069] p=0.1162; log n +0.192 [+0.124, +0.260] p=0.0000; R2=0.643
+partial correlations: overlap -0.30, log n +0.75
+Spearman rho(Overlap, F1) = -0.38 (p=0.0396)
+Spearman rho(logn, F1) = +0.88 (p=0.0000)
+min100 (n=25): overlap -0.288 p=0.1135; log n +0.264 p=0.0000
+dataset FE: overlap -0.153 p=0.2815; log n +0.205 p=0.0000
+min100 + FE (n=25): overlap -0.039 p=0.7568; log n +0.273 p=0.0000
+leave out A (n=25): overlap -0.075 p=0.5771; log n +0.195 p=0.0000
+leave out B (n=14): overlap -0.626 p=0.0154; log n +0.159 p=0.0171
+leave out C (n=19): overlap -0.221 p=0.4191; log n +0.194 p=0.0011
+WLS: overlap -0.623 p=0.0040; log n +0.247 p=0.0000
+ranks: overlap -0.247 p=0.0045; log n +0.844 p=0.0000
+N1: -0.203 p=0.1829; log n +0.189 p=0.0000; R2=0.633
+N2: -0.183 p=0.3177; log n +0.209 p=0.0000; R2=0.622
+N3: -0.238 p=0.1127; log n +0.191 p=0.0000; R2=0.644
+R: -0.183 p=0.1803; log n +0.192 p=0.0000; R2=0.634
+F1inv: -0.492 p=0.0400; log n +0.243 p=0.0000; R2=0.667

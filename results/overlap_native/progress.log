@@ -1,0 +1,99 @@
+[2026-12-10 12:03:49] new run: C:\Users\LENOVO\Downloads\Firewall_Log_AI_XAI\run\overlap_native_results_v3\run_20261210_120349
+[2026-12-10 12:03:49] datasets=['ertam_kaya', 'cicids2017', 'unsw_nb15'] draws=5 class_cap=2000 total_cap=12000 k=5
+[2026-12-10 12:03:49] === ertam_kaya ===
+[2026-12-10 12:03:49]   65,532 rows, 4 classes; common features 9, native features 11
+[2026-12-10 12:04:10]   draw 1/5: 6,054 rows, 20.7 s
+[2026-12-10 12:04:20] PROGRESS   6.7%  steps 2/30  elapsed 0:00:30  remaining ~0:07:11  expected finish Thu 2026-12-10 12:11
+[2026-12-10 12:04:30]   draw 2/5: 6,054 rows, 20.6 s
+[2026-12-10 12:04:51] PROGRESS  16.7%  steps 5/30  elapsed 0:01:01  remaining ~0:05:09  expected finish Thu 2026-12-10 12:10
+[2026-12-10 12:04:51]   draw 3/5: 6,054 rows, 20.7 s
+[2026-12-10 12:05:12]   draw 4/5: 6,054 rows, 20.8 s
+[2026-12-10 12:05:22] PROGRESS  26.7%  steps 8/30  elapsed 0:01:32  remaining ~0:04:15  expected finish Thu 2026-12-10 12:09
+[2026-12-10 12:05:33]   draw 5/5: 6,054 rows, 20.6 s
+[2026-12-10 12:05:33]   N3 and R under the common and native schemas:
+class_name  class_count  N3_common  N3_native  R_common  R_native  composite_common  composite_native_common_scale
+     allow        37640      0.055      0.007     0.088     0.013             0.285                          0.032
+      deny        14987      0.049      0.021     0.056     0.023             0.093                          0.032
+      drop        12851      0.002      0.002     0.001     0.000             0.105                          0.105
+reset-both           54      0.756      0.652     1.000     0.985             0.892                          0.833
+[2026-12-10 12:05:33] ertam_kaya: done in 0:01:43
+[2026-12-10 12:05:33] === cicids2017 ===
+[2026-12-10 12:05:52] PROGRESS  33.3%  steps 10/30  elapsed 0:02:02  remaining ~0:04:05  expected finish Thu 2026-12-10 12:09
+[2026-12-10 12:06:22] PROGRESS  33.3%  steps 10/30  elapsed 0:02:32  remaining ~0:05:05  expected finish Thu 2026-12-10 12:11
+[2026-12-10 12:06:28]   2,830,743 rows, 15 classes; common features 8, native features 70
+[2026-12-10 12:06:52] PROGRESS  33.3%  steps 10/30  elapsed 0:03:02  remaining ~0:06:05  expected finish Thu 2026-12-10 12:12
+[2026-12-10 12:07:22] PROGRESS  36.7%  steps 11/30  elapsed 0:03:33  remaining ~0:06:08  expected finish Thu 2026-12-10 12:13
+[2026-12-10 12:07:52] PROGRESS  36.7%  steps 11/30  elapsed 0:04:03  remaining ~0:07:00  expected finish Thu 2026-12-10 12:14
+[2026-12-10 12:08:06]   draw 1/5: 12,000 rows, 94.5 s
+[2026-12-10 12:08:22] PROGRESS  40.0%  steps 12/30  elapsed 0:04:33  remaining ~0:06:49  expected finish Thu 2026-12-10 12:15
+[2026-12-10 12:08:52] PROGRESS  40.0%  steps 12/30  elapsed 0:05:03  remaining ~0:07:34  expected finish Thu 2026-12-10 12:16
+[2026-12-10 12:09:22] PROGRESS  43.3%  steps 13/30  elapsed 0:05:33  remaining ~0:07:15  expected finish Thu 2026-12-10 12:16
+[2026-12-10 12:09:37]   draw 2/5: 12,000 rows, 90.8 s
+[2026-12-10 12:09:52] PROGRESS  46.7%  steps 14/30  elapsed 0:06:03  remaining ~0:06:55  expected finish Thu 2026-12-10 12:16
+[2026-12-10 12:10:22] PROGRESS  46.7%  steps 14/30  elapsed 0:06:33  remaining ~0:07:29  expected finish Thu 2026-12-10 12:17
+[2026-12-10 12:10:52] PROGRESS  50.0%  steps 15/30  elapsed 0:07:03  remaining ~0:07:03  expected finish Thu 2026-12-10 12:17
+[2026-12-10 12:11:08]   draw 3/5: 12,000 rows, 91.0 s
+[2026-12-10 12:11:22] PROGRESS  53.3%  steps 16/30  elapsed 0:07:33  remaining ~0:06:36  expected finish Thu 2026-12-10 12:17
+[2026-12-10 12:11:53] PROGRESS  53.3%  steps 16/30  elapsed 0:08:04  remaining ~0:07:03  expected finish Thu 2026-12-10 12:18
+[2026-12-10 12:12:23] PROGRESS  56.7%  steps 17/30  elapsed 0:08:34  remaining ~0:06:33  expected finish Thu 2026-12-10 12:18
+[2026-12-10 12:12:39]   draw 4/5: 12,000 rows, 90.7 s
+[2026-12-10 12:12:53] PROGRESS  60.0%  steps 18/30  elapsed 0:09:04  remaining ~0:06:02  expected finish Thu 2026-12-10 12:18
+[2026-12-10 12:13:24] PROGRESS  60.0%  steps 18/30  elapsed 0:09:34  remaining ~0:06:23  expected finish Thu 2026-12-10 12:19
+[2026-12-10 12:13:54] PROGRESS  63.3%  steps 19/30  elapsed 0:10:04  remaining ~0:05:50  expected finish Thu 2026-12-10 12:19
+[2026-12-10 12:14:10]   draw 5/5: 12,000 rows, 90.7 s
+[2026-12-10 12:14:10]   N3 and R under the common and native schemas:
+                class_name  class_count  N3_common  N3_native  R_common  R_native  composite_common  composite_native_common_scale
+                    BENIGN      2273097      0.192      0.089     0.241     0.149             0.616                          0.357
+                       Bot         1966      0.014      0.009     0.024     0.011             0.185                          0.132
+                      DDoS       128027      0.008      0.010     0.025     0.018             0.276                          0.090
+             DoS GoldenEye        10293      0.054      0.004     0.127     0.005             0.385                          0.146
+                  DoS Hulk       231073      0.015      0.011     0.023     0.013             0.224                          0.135
+          DoS Slowhttptest         5499      0.012      0.011     0.016     0.016             0.172                          0.109
+             DoS slowloris         5796      0.024      0.013     0.043     0.015             0.217                          0.137
+               FTP-Patator         7938      0.003      0.003     0.005     0.005             0.173                          0.155
+                Heartbleed           11      0.091      0.000     0.091     0.000             0.156                          0.089
+              Infiltration           36      0.317      0.311     0.622     0.417             0.615                          0.521
+                  PortScan       158930      0.035      0.018     0.077     0.009             0.291                          0.167
+               SSH-Patator         5897      0.007      0.009     0.011     0.013             0.206                          0.137
+  Web Attack � Brute Force         1507      0.331      0.332     0.288     0.329             0.553                          0.444
+Web Attack � Sql Injection           21      0.429      0.514     0.524     0.762             0.868                          0.957
+          Web Attack � XSS          652      0.531      0.524     0.535     0.525             0.802                          0.701
+[2026-12-10 12:14:10] cicids2017: done in 0:08:37
+[2026-12-10 12:14:10] === unsw_nb15 ===
+[2026-12-10 12:14:24] PROGRESS  66.7%  steps 20/30  elapsed 0:10:34  remaining ~0:05:17  expected finish Thu 2026-12-10 12:19
+[2026-12-10 12:14:53]   2,540,047 rows, 10 classes; common features 10, native features 43
+[2026-12-10 12:14:54] PROGRESS  66.7%  steps 20/30  elapsed 0:11:05  remaining ~0:05:32  expected finish Thu 2026-12-10 12:20
+[2026-12-10 12:15:24] PROGRESS  66.7%  steps 20/30  elapsed 0:11:35  remaining ~0:05:47  expected finish Thu 2026-12-10 12:21
+[2026-12-10 12:15:54] PROGRESS  70.0%  steps 21/30  elapsed 0:12:05  remaining ~0:05:10  expected finish Thu 2026-12-10 12:21
+[2026-12-10 12:16:29] PROGRESS  70.0%  steps 21/30  elapsed 0:12:40  remaining ~0:05:25  expected finish Thu 2026-12-10 12:21
+[2026-12-10 12:16:30]   draw 1/5: 12,000 rows, 94.6 s
+[2026-12-10 12:16:59] PROGRESS  73.3%  steps 22/30  elapsed 0:13:10  remaining ~0:04:47  expected finish Thu 2026-12-10 12:21
+[2026-12-10 12:17:29] PROGRESS  76.7%  steps 23/30  elapsed 0:13:40  remaining ~0:04:09  expected finish Thu 2026-12-10 12:21
+[2026-12-10 12:18:03] PROGRESS  76.7%  steps 23/30  elapsed 0:14:14  remaining ~0:04:19  expected finish Thu 2026-12-10 12:22
+[2026-12-10 12:18:04]   draw 2/5: 12,000 rows, 93.9 s
+[2026-12-10 12:18:33] PROGRESS  80.0%  steps 24/30  elapsed 0:14:44  remaining ~0:03:41  expected finish Thu 2026-12-10 12:22
+[2026-12-10 12:19:03] PROGRESS  83.3%  steps 25/30  elapsed 0:15:14  remaining ~0:03:02  expected finish Thu 2026-12-10 12:22
+[2026-12-10 12:19:37] PROGRESS  83.3%  steps 25/30  elapsed 0:15:47  remaining ~0:03:09  expected finish Thu 2026-12-10 12:22
+[2026-12-10 12:19:38]   draw 3/5: 12,000 rows, 93.7 s
+[2026-12-10 12:20:07] PROGRESS  86.7%  steps 26/30  elapsed 0:16:17  remaining ~0:02:30  expected finish Thu 2026-12-10 12:22
+[2026-12-10 12:20:37] PROGRESS  90.0%  steps 27/30  elapsed 0:16:47  remaining ~0:01:51  expected finish Thu 2026-12-10 12:22
+[2026-12-10 12:21:11] PROGRESS  90.0%  steps 27/30  elapsed 0:17:21  remaining ~0:01:55  expected finish Thu 2026-12-10 12:23
+[2026-12-10 12:21:12]   draw 4/5: 12,000 rows, 94.1 s
+[2026-12-10 12:21:41] PROGRESS  93.3%  steps 28/30  elapsed 0:17:51  remaining ~0:01:16  expected finish Thu 2026-12-10 12:22
+[2026-12-10 12:22:11] PROGRESS  96.7%  steps 29/30  elapsed 0:18:21  remaining ~0:00:37  expected finish Thu 2026-12-10 12:22
+[2026-12-10 12:22:45] PROGRESS  96.7%  steps 29/30  elapsed 0:18:56  remaining ~0:00:39  expected finish Thu 2026-12-10 12:23
+[2026-12-10 12:22:46]   draw 5/5: 12,000 rows, 94.4 s
+[2026-12-10 12:22:46]   N3 and R under the common and native schemas:
+    class_name  class_count  N3_common  N3_native  R_common  R_native  composite_common  composite_native_common_scale
+      Analysis         2677      0.831      0.763     0.883     0.776             0.792                          0.619
+     Backdoors         2329      0.924      0.892     0.965     0.910             0.855                          0.834
+           DoS        16353      0.885      0.819     0.935     0.897             0.817                          0.808
+      Exploits        44525      0.700      0.619     0.776     0.649             0.781                          0.647
+       Fuzzers        24246      0.374      0.388     0.515     0.416             0.561                          0.493
+       Generic       215481      0.023      0.025     0.023     0.027             0.318                          0.003
+        Normal      2218764      0.143      0.018     0.244     0.024             0.245                          0.000
+Reconnaissance        13987      0.348      0.426     0.394     0.461             0.597                          0.554
+     Shellcode         1511      0.151      0.168     0.120     0.195             0.149                          0.170
+         Worms          174      0.722      0.568     0.859     0.793             0.762                          0.583
+[2026-12-10 12:22:46] unsw_nb15: done in 0:08:36
+[2026-12-10 12:22:46] done in 0:18:57 -> C:\Users\LENOVO\Downloads\Firewall_Log_AI_XAI\run\overlap_native_results_v3\run_20261210_120349
