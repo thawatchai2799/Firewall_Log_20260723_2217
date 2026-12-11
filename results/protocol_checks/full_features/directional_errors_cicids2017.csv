@@ -1,0 +1,13 @@
+dataset,variant,class,schema,support,tp,recall,fn_total,fp_total,precision,fn_to,fp_from
+cicids2017,xgb_classweight,Bot,common,1966,1893,0.9628687690742624,73,14820,0.11326512295817627,BENIGN 73,"BENIGN 14,820"
+cicids2017,xgb_classweight,Bot,native,1966,1945,0.9893184130213631,21,1022,0.6555443208628244,BENIGN 21,"BENIGN 1,022"
+cicids2017,xgb_classweight,Heartbleed,common,11,10,0.9090909090909091,1,0,1.0,Infiltration 1,
+cicids2017,xgb_classweight,Heartbleed,native,11,11,1.0,0,2,0.8461538461538461,,BENIGN 2
+cicids2017,xgb_classweight,Infiltration,common,36,34,0.9444444444444444,2,11,0.7555555555555555,BENIGN 2,BENIGN 10; Heartbleed 1
+cicids2017,xgb_classweight,Infiltration,native,36,33,0.9166666666666666,3,2,0.9428571428571428,BENIGN 3,BENIGN 2
+cicids2017,xgb_classweight,Brute Force,common,1507,818,0.5428002654280026,689,7036,0.10415075120957473,XSS 666; Sql Injection 11; BENIGN 9,"BENIGN 6,852; XSS 147; DoS Hulk 17"
+cicids2017,xgb_classweight,Brute Force,native,1507,1172,0.7777040477770405,335,389,0.7508007687379885,XSS 331; BENIGN 2; DoS slowloris 1,XSS 365; BENIGN 7; DoS slowloris 5
+cicids2017,xgb_classweight,Sql Injection,common,21,11,0.5238095238095238,10,46,0.19298245614035087,Brute Force 5; BENIGN 3; DoS Hulk 1,DoS Hulk 26; Brute Force 11; BENIGN 8
+cicids2017,xgb_classweight,Sql Injection,native,21,14,0.6666666666666666,7,5,0.7368421052631579,Brute Force 3; DoS GoldenEye 2; DoS slowloris 1,BENIGN 3; Brute Force 1; DoS slowloris 1
+cicids2017,xgb_classweight,XSS,common,652,492,0.754601226993865,160,11945,0.03955937927152851,Brute Force 147; BENIGN 9; DoS Hulk 4,"BENIGN 10,582; DoS Hulk 683; Brute Force 666"
+cicids2017,xgb_classweight,XSS,native,652,282,0.4325153374233129,370,375,0.4292237442922374,Brute Force 365; BENIGN 3; DoS Slowhttptest 1,Brute Force 331; BENIGN 33; PortScan 7
